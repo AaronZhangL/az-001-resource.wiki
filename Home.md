@@ -25,4 +25,10 @@ Pacemaker＋Corosyncメモ(http://www.tohoho-web.com/ex/pacemaker.html)
 ■DRBD(https://www.drbd.org/en/)
 DRBD (Distributed Replicated Block Device) 是 Linux 平台上的分散式储存系统。其中包含了核心模组，数个使用者空间管理程式及 shell scripts，通常用于高可用性（high availability, HA）丛集。DRBD 类似磁盘阵列的RAID 1（镜像），只不过 RAID 1 是在同一台电脑内，而 DRBD 是透过网络。
 DRBD 是以 GPL2 授权散布的自由软件。
+<pre>
+DRBD 配置工具
+drbdadm：高级管理工具，管理/etc/drbd.conf，向drbdsetup和drbdmeta发送指令。
+drbdsetup：配置装载进kernel的DRBD模块，平时很少直接用。
+drbdmeta：管理META数据结构，平时很少直接用。
+</pre>
 ![drbd-cloud-page-illustration](https://www.drbd.org/images/drbd9/drbd-cloud-page-illustration.png)

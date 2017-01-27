@@ -39,7 +39,7 @@ drbdmeta：管理META数据结构，平时很少直接用。
 
 ■Network Time Protocol daemon(https://wiki.archlinux.org/index.php/Network_Time_Protocol_daemon_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
 ■NFS(https://wiki.archlinux.org/index.php/NFS_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
-■
+■Watchdog(http://pythonhosted.org/watchdog/)监控以及重启
 ■
 ■
 ■

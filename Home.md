@@ -17,3 +17,7 @@ Pacemaker＋Corosyncメモ(http://www.tohoho-web.com/ex/pacemaker.html)
  <tr><td><b>Pacemaker</b></td><td>Heartbeat＋Pacemaner または Corosync＋Pacemaker の組み合わせで使用します。Heartbeat のクラスタリソース管理(CRM)が独立強化されたもので、Corosync など他の監視ツールから起動され、リソースの制御を行います。</td></tr>
  <tr><td><b>pcs</b></td><td>Pacemaker Configuration Tool。Corosync＋Pacemaker を操作するコマンドラインツールです。</td></tr>
 </tbody></table>
+
+■How To Create a High Availability Setup with Corosync, Pacemaker, and Floating IPs on Ubuntu 14.04
+(https://www.digitalocean.com/community/tutorials/how-to-create-a-high-availability-setup-with-corosync-pacemaker-and-floating-ips-on-ubuntu-14-04)
+https://assets.digitalocean.com/articles/high_availability/ha-diagram-animated.gif

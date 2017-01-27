@@ -9,9 +9,10 @@ Corosync enables servers to communicate as a cluster, while Pacemaker provides t
 
 </pre>
 
-
-ツール	説明
-Heartbeat	Linux-HA グループによって提供される Linux 用のクラスタソフト。クラスタ内のノードを監視し、障害発生時に VIP などのリソースを他のノードに移動させる機能を持ちます。監視機能と、クラスタリソース管理機能(CRM)から構成されていましたが、V3 からは CRM が Pacemaker として独立しました。
-Corosync	Heartbeat と同様の監視機能を持つ OSS です。RHEL6/CentOS6 では Heartbeat＋Pacemaker が一般的でしたが、RHEL7/CentOS7 では Corosync＋Pacemaker の組み合わせがよく利用されているようです。
-Pacemaker	Heartbeat＋Pacemaner または Corosync＋Pacemaker の組み合わせで使用します。Heartbeat のクラスタリソース管理(CRM)が独立強化されたもので、Corosync など他の監視ツールから起動され、リソースの制御を行います。
-pcs	Pacemaker Configuration Tool。Corosync＋Pacemaker を操作するコマンドラインツールです。
+<table class="tb1">
+ <tbody><tr><th>ツール</th><th>説明</th></tr>
+ <tr><td><b>Heartbeat</b></td><td>Linux-HA グループによって提供される Linux 用のクラスタソフト。クラスタ内のノードを監視し、障害発生時に VIP などのリソースを他のノードに移動させる機能を持ちます。監視機能と、クラスタリソース管理機能(CRM)から構成されていましたが、V3 からは CRM が Pacemaker として独立しました。</td></tr>
+ <tr><td><b>Corosync</b></td><td>Heartbeat と同様の監視機能を持つ OSS です。RHEL6/CentOS6 では Heartbeat＋Pacemaker が一般的でしたが、RHEL7/CentOS7 では Corosync＋Pacemaker の組み合わせがよく利用されているようです。</td></tr>
+ <tr><td><b>Pacemaker</b></td><td>Heartbeat＋Pacemaner または Corosync＋Pacemaker の組み合わせで使用します。Heartbeat のクラスタリソース管理(CRM)が独立強化されたもので、Corosync など他の監視ツールから起動され、リソースの制御を行います。</td></tr>
+ <tr><td><b>pcs</b></td><td>Pacemaker Configuration Tool。Corosync＋Pacemaker を操作するコマンドラインツールです。</td></tr>
+</tbody></table>

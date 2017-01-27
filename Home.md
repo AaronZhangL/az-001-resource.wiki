@@ -32,3 +32,9 @@ drbdsetup：配置装载进kernel的DRBD模块，平时很少直接用。
 drbdmeta：管理META数据结构，平时很少直接用。
 </pre>
 ![drbd-cloud-page-illustration](https://www.drbd.org/images/drbd9/drbd-cloud-page-illustration.png)
+
+■Linux 高可用（HA）集群之DRBD详解（http://freeloda.blog.51cto.com/2033581/1275384）
+![](http://img1.51cto.com/attachment/201308/17/2033581_1376720329Miiy.png)
+![](http://img1.51cto.com/attachment/201308/17/2033581_1376720329qQj1.png)
+
+

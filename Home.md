@@ -8,3 +8,10 @@ Pacemaker is an open source cluster resource manager (CRM), a system that coordi
 Corosync enables servers to communicate as a cluster, while Pacemaker provides the ability to control how the cluster behaves.
 
 </pre>
+
+
+ツール	説明
+Heartbeat	Linux-HA グループによって提供される Linux 用のクラスタソフト。クラスタ内のノードを監視し、障害発生時に VIP などのリソースを他のノードに移動させる機能を持ちます。監視機能と、クラスタリソース管理機能(CRM)から構成されていましたが、V3 からは CRM が Pacemaker として独立しました。
+Corosync	Heartbeat と同様の監視機能を持つ OSS です。RHEL6/CentOS6 では Heartbeat＋Pacemaker が一般的でしたが、RHEL7/CentOS7 では Corosync＋Pacemaker の組み合わせがよく利用されているようです。
+Pacemaker	Heartbeat＋Pacemaner または Corosync＋Pacemaker の組み合わせで使用します。Heartbeat のクラスタリソース管理(CRM)が独立強化されたもので、Corosync など他の監視ツールから起動され、リソースの制御を行います。
+pcs	Pacemaker Configuration Tool。Corosync＋Pacemaker を操作するコマンドラインツールです。

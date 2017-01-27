@@ -35,6 +35,6 @@ drbdmeta：管理META数据结构，平时很少直接用。
 
 ■Linux 高可用（HA）集群之DRBD详解（http://freeloda.blog.51cto.com/2033581/1275384）
 ![](http://img1.51cto.com/attachment/201308/17/2033581_1376720329zu28.png)
-![](http://img1.51cto.com/attachment/201308/17/2033581_1376720329qQj1.png)
+![](http://img1.51cto.com/attachment/201308/17/2033581_1376720328xCCH.png)
 
 

@@ -8,6 +8,7 @@ Pacemaker is an open source cluster resource manager (CRM), a system that coordi
 Corosync enables servers to communicate as a cluster, while Pacemaker provides the ability to control how the cluster behaves.
 
 </pre>
+Pacemaker＋Corosyncメモ(http://www.tohoho-web.com/ex/pacemaker.html)
 
 <table class="tb1">
  <tbody><tr><th>ツール</th><th>説明</th></tr>

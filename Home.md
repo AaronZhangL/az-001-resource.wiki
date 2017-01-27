@@ -23,4 +23,6 @@ Pacemaker＋Corosyncメモ(http://www.tohoho-web.com/ex/pacemaker.html)
 ![This diagram demonstrates the concept of the described setup](https://assets.digitalocean.com/articles/high_availability/ha-diagram-animated.gif)
 
 ■DRBD(https://www.drbd.org/en/)
+DRBD (Distributed Replicated Block Device) 是 Linux 平台上的分散式储存系统。其中包含了核心模组，数个使用者空间管理程式及 shell scripts，通常用于高可用性（high availability, HA）丛集。DRBD 类似磁盘阵列的RAID 1（镜像），只不过 RAID 1 是在同一台电脑内，而 DRBD 是透过网络。
+DRBD 是以 GPL2 授权散布的自由软件。
 ![drbd-cloud-page-illustration](https://www.drbd.org/images/drbd9/drbd-cloud-page-illustration.png)

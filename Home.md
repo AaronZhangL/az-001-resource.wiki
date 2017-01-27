@@ -21,3 +21,6 @@ Pacemaker＋Corosyncメモ(http://www.tohoho-web.com/ex/pacemaker.html)
 ■How To Create a High Availability Setup with Corosync, Pacemaker, and Floating IPs on Ubuntu 14.04
 (https://www.digitalocean.com/community/tutorials/how-to-create-a-high-availability-setup-with-corosync-pacemaker-and-floating-ips-on-ubuntu-14-04)
 ![This diagram demonstrates the concept of the described setup](https://assets.digitalocean.com/articles/high_availability/ha-diagram-animated.gif)
+
+■DRBD(https://www.drbd.org/en/)
+![drbd-cloud-page-illustration](https://www.drbd.org/images/drbd9/drbd-cloud-page-illustration.png)

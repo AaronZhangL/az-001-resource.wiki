@@ -8,3 +8,6 @@ https://github.com/takuti/nlp100-2015
 ## 【人工知能】【自然言語処理】自然言語処理による「形態素解析」人名・地名・組織名の抽出や、高度で高速な重要語抽出ロジック、「構文解析」や「意味解析」を駆使したさまざまな機械要約処理の実装、「オントロジー」や「再帰的ニューラルネットワーク」による、文脈のエッセンスの抽出手法を、シェルスクリプトで学ぶ
 https://github.com/AaronZhangL/NLP_NaturalLanguageProcessing_JP
 
+##自然言語処理100本ノックの解答 
+https://github.com/tdrk18/nlp100/tree/master/section1
+

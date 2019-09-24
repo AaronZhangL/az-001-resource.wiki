@@ -8,8 +8,19 @@ http://machineintelligenceafrica.org/blog/deep-learning-google-tensorflow-ibm-wa
 
 ## The 3rd edition of course.fast.ai
 https://github.com/fastai/course-v3
+
 ## Conditional Transformer Language Model for Controllable Generation https://arxiv.org/abs/1909.05858
 https://github.com/salesforce/ctrl
+
+## Fast BPE
+https://github.com/glample/fastBPE
+
+## tensorflow
+https://www.tensorflow.org/
+
+## google cloud
+https://cloud.google.com/storage/docs/gsutil_install#linux
+
 
 # --------Leraning----------
 ## AI学习，中文

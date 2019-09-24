@@ -11,8 +11,7 @@ https://github.com/fastai/course-v3
 ## Conditional Transformer Language Model for Controllable Generation https://arxiv.org/abs/1909.05858
 https://github.com/salesforce/ctrl
 
-# --------------
-# Leraning
+# --------Leraning----------
 ## AI学习，中文
 http://aijiaoai.greedyai.com
 

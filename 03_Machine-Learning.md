@@ -15,3 +15,8 @@ https://github.com/salesforce/ctrl
 # Leraning
 ## AI学习，中文
 http://aijiaoai.greedyai.com
+
+## Machine Learning Mindset
+http://www.machinelearningmindset.com/welcome-to-machine-learning-mindset/
+https://github.com/machinelearningmindset/TensorFlow-Course
+

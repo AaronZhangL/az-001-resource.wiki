@@ -15,6 +15,14 @@ https://github.com/salesforce/ctrl
 ## Fast BPE
 https://github.com/glample/fastBPE
 
+## 大规模中文自然语言处理语料 Large Scale Chinese Corpus for NLP
+https://github.com/brightmart/nlp_chinese_corpus
+
+## THUCTC: 一个高效的中文文本分类工具包
+http://thuctc.thunlp.org/#%E8%8E%B7%E5%8F%96%E9%93%BE%E6%8E%A5
+
+
+
 ## tensorflow
 https://www.tensorflow.org/
 

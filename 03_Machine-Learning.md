@@ -21,6 +21,9 @@ https://www.tensorflow.org/
 ## google cloud
 https://cloud.google.com/storage/docs/gsutil_install#linux
 
+# --------Reference---------
+## Top 200 deep learning Github repositories sorted by the number of stars.
+https://github.com/mbadry1/Top-Deep-Learning
 
 # --------Leraning----------
 ## AI学习，中文

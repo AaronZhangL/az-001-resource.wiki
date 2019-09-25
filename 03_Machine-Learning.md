@@ -44,3 +44,10 @@ http://aijiaoai.greedyai.com
 http://www.machinelearningmindset.com/welcome-to-machine-learning-mindset/
 https://github.com/machinelearningmindset/TensorFlow-Course
 
+# -------Product Solution-----
+## transformer xl在中文文本生成上的尝试（效果意外的好，可写小说、古诗）（transformer xl for text generation of chinese）
+https://github.com/GaoPeng97/transformer-xl-chinese
+
+## Chinese version of GPT2 training code, using BERT or BPE tokenizer.
+https://github.com/Morizeyao/GPT2-Chinese
+

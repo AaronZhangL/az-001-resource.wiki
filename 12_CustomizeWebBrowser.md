@@ -28,3 +28,8 @@ Example:
 </pre>
 
 
+#### Reference
+
+https://www.bugbugnow.net/2018/04/firefox-userchromecss.html
+
+https://superuser.com/questions/1351717/multi-row-tab-bar-in-firefox-quantum

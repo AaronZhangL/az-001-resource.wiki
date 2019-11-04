@@ -10,3 +10,10 @@ https://qiita.com/akidroid/items/9f983f875e98eae2fda8
 
 ## pyenv と pyenv-virtualenv をインストールする
 https://qiita.com/shigechioyo/items/198211e84f8e0e9a5c18
+
+## yarn upgrade
+https://yarnpkg.com/lang/ja/docs/cli/upgrade/
+```
+yarn upgrade [package | package@tag | package@version | @scope/]... [--ignore-engines] [--pattern]
+```
+
